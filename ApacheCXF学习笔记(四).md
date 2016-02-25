@@ -19,3 +19,17 @@
 - Local: 
 ![Local传输](attachment/img/4/transport-local.png)
 
+## 高级特性
+### phase
+phase指的是具有相同或相似功能的拦截器分类. chain由一系列拦截器组成. CXF中的chain分为:
+- InBound Chain: 如下phase属于Inbound Chain
+![InBound Chain的phase](attachment/img/4/inboundchain-phases.png)
+- OutBound Chain
+![OutBound Chain的phase](attachment/img/4/outboundchain-phases.png)
+- Fault Chain
+
+### feature
+feature不同于interceptor, 它是对client, server, bus, 和interceptor提供额外的功能. 当前初始化时, 其initialize()方法会被调用
+
+### invoker
+invoker对service endpoint起作用. 可以将其理解成类似于AOP的作用
