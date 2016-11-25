@@ -21,7 +21,8 @@
 ![JMS传输](attachment/img/4/transport-jms.png)
 
 - Local: 
-![Local传输](attachment/img/4/transport-local.png)
+
+	![Local传输](attachment/img/4/transport-local.png)
 
 ## 高级特性
 ### phase
