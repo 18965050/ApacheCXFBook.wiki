@@ -9,13 +9,17 @@
 
   http-conf:client可用的属性见下:
 ![http-conf:client属性](attachment/img/4/httpconduit-httpconf-client.png)
+
 - HTTP Destination: 用于server端的HTTP设置. 结合<http-conf:destination>和<http-conf:server>标签使用
   
   http-conf:server可用的属性见下:
 ![http-conf:server属性](attachment/img/4/httpdestination-httpconf-server.png)
+
 - HTTPs: 使用HTTP Conduit可以很轻松的实现HTTPs传输. 当然, server服务器(比如Tomcat, Jetty,Resin等)也需要配置支持HTTPs
+
 - JMS: 使用JMS可实现异步传输
 ![JMS传输](attachment/img/4/transport-jms.png)
+
 - Local: 
 ![Local传输](attachment/img/4/transport-local.png)
 
